@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="@drawable/pin"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:weightSum="100"
+    tools:context=".Home_Activity">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/appbar"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="8">
+
+
+        <Toolbar
+            android:id="@+id/toolbar"
+            android:title="FurniGo"
+            android:titleTextAppearance="@style/ToolbarTitleText"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:titleTextColor="@color/text_shadow_white"
+            android:background="@color/HomeToolbarBtmNvVewClr">
+
+        <ImageView
+            android:id="@+id/profile"
+            android:layout_width="40dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="250dp"
+            android:src="@drawable/profile" />
+
+        </Toolbar>
+    </com.google.android.material.appbar.AppBarLayout>
+
+
+    <FrameLayout
+        android:id="@+id/frameLayout"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="92"/>
+
+<!--    <me.ibrahimsn.lib.SmoothBottomBar-->
+<!--        android:id="@+id/bottomNavigation"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="0dp"-->
+<!--        android:background="#2E0842"-->
+<!--        app:itemIconSize="35dp"-->
+<!--        app:labelVisibilityMode="labeled"-->
+<!--        app:itemIconTint="@color/purple_700"-->
+<!--        app:itemTextColor="@color/black"-->
+<!--        app:menu="@menu/bottom_navigation_items"-->
+<!--        android:layout_weight=".1"/>-->
+
+
+<!--    <com.google.android.material.bottomnavigation.BottomNavigationView-->
+<!--        android:id="@+id/bottomNavigation"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:background="#2E0842"-->
+<!--        app:itemIconSize="35dp"-->
+<!--        android:layout_weight=".01"-->
+<!--        app:labelVisibilityMode="labeled"-->
+<!--        app:itemIconTint="@color/text_shadow_white"-->
+<!--        app:itemTextColor="@color/text_shadow_white"-->
+<!--        app:menu="@menu/bottom_navigation_items"/>-->
+
+
+    <me.ibrahimsn.lib.SmoothBottomBar
+        android:id="@+id/bottomNavigation"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        app:backgroundColor="@color/HomeToolbarBtmNvVewClr"
+        app:textColor="@color/white"
+        android:layout_weight="0.01"
+        android:layout_alignParentBottom="true"
+        app:menu="@menu/bottom_navigation_items"/>
+
+</LinearLayout>

@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name" >FurniGo</string>
+    <string name="screen1">Stylish Living</string>
+    <string name="screen2">Cozy Spaces</string>
+    <string name="screen3">Perfect Comfort</string>
+    <string name="screen1desc"> Beautiful and comfortable furniture for your home.</string>
+    <string name="screen2desc"> Make your home warm and inviting with our furniture.</string>
+    <string name="screen3desc"> Soft, strong, and stylish furniture for everyday use.</string>
+    <string name="startDesc">screen description</string>
+    //menu strings
+    <string name="home">Home</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="furnigo">FurniGo</string>
+    <string name="help_support"><![CDATA[Help & Support]]></string>
+</resources>
